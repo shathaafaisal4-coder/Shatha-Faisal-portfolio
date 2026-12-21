@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shathaafaisal4-coder.github.io/shatha-data-analyst-portfolio/sitemap.xml
